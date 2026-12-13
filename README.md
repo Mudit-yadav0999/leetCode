@@ -15,6 +15,7 @@
 | [0496-next-greater-element-i](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0503-next-greater-element-ii/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/1480-running-sum-of-1d-array/) | Easy |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Mudit-yadav0999/leetCode/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/3483-unique-3-digit-even-numbers/) | Easy |
 ## Hash Table
@@ -46,6 +47,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0344-reverse-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
