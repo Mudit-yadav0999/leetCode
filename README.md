@@ -51,11 +51,13 @@
 | [0412-fizz-buzz](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0011-container-with-most-water/) | Medium |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -112,10 +114,12 @@
 | [0155-min-stack](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0155-min-stack/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0503-next-greater-element-ii/) | Medium |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0020-valid-parentheses/) | Easy |
+| [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
