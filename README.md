@@ -22,6 +22,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0013-roman-to-integer/) | Easy |
 | [0169-majority-element](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0169-majority-element/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0496-next-greater-element-i/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
@@ -30,6 +31,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0066-plus-one/) | Easy |
 | [0412-fizz-buzz](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
@@ -45,6 +47,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0344-reverse-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0344-reverse-string/) | Easy |
