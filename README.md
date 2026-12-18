@@ -33,6 +33,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0066-plus-one/) | Easy |
@@ -95,6 +96,7 @@
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0050-powx-n/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/3483-unique-3-digit-even-numbers/) | Easy |
 ## String Matching
@@ -173,4 +175,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
