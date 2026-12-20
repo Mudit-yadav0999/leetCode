@@ -97,6 +97,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0050-powx-n/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/3483-unique-3-digit-even-numbers/) | Easy |
 ## String Matching
@@ -179,4 +180,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0021-merge-two-sorted-lists/) | Easy |
 <!---LeetCode Topics End-->
