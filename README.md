@@ -50,6 +50,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0013-roman-to-integer](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
@@ -70,6 +71,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0015-3sum/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
@@ -91,6 +93,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0053-maximum-subarray](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Recursion
@@ -181,4 +184,8 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0021-merge-two-sorted-lists/) | Easy |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
