@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0027-remove-element/) | Easy |
+| [0035-search-insert-position](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0035-search-insert-position/) | Easy |
 | [0053-maximum-subarray](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0066-plus-one/) | Easy |
 | [0084-largest-rectangle-in-histogram](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Hard/0084-largest-rectangle-in-histogram/) | Hard |
@@ -190,4 +191,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0005-longest-palindromic-substring/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0035-search-insert-position/) | Easy |
 <!---LeetCode Topics End-->
