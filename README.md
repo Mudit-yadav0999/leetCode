@@ -60,6 +60,7 @@
 | [0020-valid-parentheses](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0058-length-of-last-word/) | Easy |
+| [0125-valid-palindrome](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0412-fizz-buzz/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/2114-maximum-number-of-words-found-in-sentences/) | Easy |
@@ -80,6 +81,7 @@
 | [0015-3sum](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0125-valid-palindrome](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
