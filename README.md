@@ -28,6 +28,7 @@
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0141-linked-list-cycle](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0169-majority-element/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0496-next-greater-element-i/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
@@ -82,6 +83,7 @@
 | [0027-remove-element](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0125-valid-palindrome](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0141-linked-list-cycle/) | Easy |
 | [0344-reverse-string](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -193,6 +195,7 @@
 | [0002-add-two-numbers](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0021-merge-two-sorted-lists/) | Easy |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0083-remove-duplicates-from-sorted-list/) | Easy |
+| [0141-linked-list-cycle](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0141-linked-list-cycle/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -219,4 +222,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0110-balanced-binary-tree](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0110-balanced-binary-tree/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Mudit-yadav0999/leetCode/tree/main/C++/Easy/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
